@@ -5,8 +5,8 @@
 
 ### ━ ━ ━ ━ ━ ◈ ABOUT ◈ ━ ━ ━ ━ ━
 
-Currently building: Phyllon · Learning: Javascript
-Ask me about: React, Python · Based in India
+Currently building: **[project]** · Learning: **[TypeScript]**
+Ask me about: **[React, Python]** · Based in India
 
 ### ━ ━ ━ ━ ━ ◈ STACK ◈ ━ ━ ━ ━ ━
 
@@ -24,10 +24,6 @@ Ask me about: React, Python · Based in India
 
 ### ━ ━ ━ ━ ━ ◈ ◈ ━ ━ ━ ━ ━
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/navb12/navb12/output/snake-dark.svg" />
-  <img alt="snake" src="https://raw.githubusercontent.com/navb12/navb12/output/snake.svg" width="100%" />
-</picture>
 
 <br>
 
