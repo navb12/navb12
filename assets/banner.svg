@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 200" width="900" height="200">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#17191d"/><stop offset="1" stop-color="#0b0c0e"/></linearGradient>
+<linearGradient id="silver" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7c828b"/><stop offset="0.25" stop-color="#f4f6f8"/><stop offset="0.5" stop-color="#a3a9b1"/><stop offset="0.75" stop-color="#ffffff"/><stop offset="1" stop-color="#7c828b"/></linearGradient>
+<linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#c9ced6" stop-opacity="0"/><stop offset="0.5" stop-color="#e6e9ee"/><stop offset="1" stop-color="#c9ced6" stop-opacity="0"/></linearGradient>
+</defs>
+<rect width="900" height="200" fill="url(#bg)"/>
+<rect x="100" y="58" width="700" height="1" fill="url(#line)"/>
+<rect x="100" y="142" width="700" height="1" fill="url(#line)"/>
+<text x="459" y="116" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="200" font-size="54" letter-spacing="18" fill="url(#silver)">Hi! I'm Navya</text>
+<text x="455" y="170" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="300" font-size="12" letter-spacing="10" fill="#7c828b">DEVELOPER  /  BUILDER</text>
+</svg>
